@@ -210,11 +210,11 @@ def all_light_mode_css(self_color, self_light, self_rgb):
     html:not(.dark) .bg-red-900\\/20 { background-color: rgba(185, 28, 28, 0.08); }
     html:not(.dark) .border-red-500\\/30 { border-color: rgba(185, 28, 28, 0.25); }
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .text-primary { color: #AA85B1; }
     html:not(.dark) .bg-primary\\/10 { background-color: rgba(161, 98, 7, 0.08); }
     html:not(.dark) .border-primary\\/40 { border-color: rgba(161, 98, 7, 0.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #AA85B1; }
     html:not(.dark) .hover\\:text-sky-300:hover { color: #0284c7; }
     html:not(.dark) .hover\\:text-yellow-300:hover { color: #854d0e; }
     html:not(.dark) .bg-dark-900\\/95 { background-color: rgba(255, 255, 255, 0.95); }''')
